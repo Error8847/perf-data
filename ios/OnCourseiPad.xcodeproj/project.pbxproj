@@ -1,0 +1,164 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+/* Begin PBXBuildFile section */
+  000000000000000000000200 /* OnCourseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000100 /* OnCourseApp.swift */; };
+  000000000000000000000201 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000101 /* ContentView.swift */; };
+  000000000000000000000202 /* SensorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000102 /* SensorManager.swift */; };
+  000000000000000000000203 /* SensorModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000103 /* SensorModels.swift */; };
+  000000000000000000000204 /* EFISView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000104 /* EFISView.swift */; };
+  000000000000000000000205 /* UIFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000105 /* UIFormat.swift */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+  000000000000000000000100 /* OnCourseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnCourseApp.swift; sourceTree = "<group>"; };
+  000000000000000000000101 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+  000000000000000000000102 /* SensorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorManager.swift; sourceTree = "<group>"; };
+  000000000000000000000103 /* SensorModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorModels.swift; sourceTree = "<group>"; };
+  000000000000000000000104 /* EFISView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EFISView.swift; sourceTree = "<group>"; };
+  000000000000000000000105 /* UIFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIFormat.swift; sourceTree = "<group>"; };
+  000000000000000000000309 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+  000000000000000000000308 /* ON COURSE iPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ON COURSE iPad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+  000000000000000000000303 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+  000000000000000000000305 = {isa = PBXGroup; children = ( 000000000000000000000306 /* OnCourseiPad */, 000000000000000000000307 /* Products */, ); sourceTree = "<group>"; };
+  000000000000000000000306 /* OnCourseiPad */ = {isa = PBXGroup; children = (
+    000000000000000000000100 /* OnCourseApp.swift */,
+    000000000000000000000101 /* ContentView.swift */,
+    000000000000000000000102 /* SensorManager.swift */,
+    000000000000000000000103 /* SensorModels.swift */,
+    000000000000000000000104 /* EFISView.swift */,
+    000000000000000000000105 /* UIFormat.swift */,
+    000000000000000000000309 /* Info.plist */,
+    ); path = OnCourseiPad; sourceTree = "<group>"; };
+  000000000000000000000307 /* Products */ = {isa = PBXGroup; children = ( 000000000000000000000308 /* ON COURSE iPad.app */, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+  000000000000000000000301 /* ON COURSE iPad */ = {isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000315 /* Build configuration list for PBXNativeTarget "ON COURSE iPad" */; buildPhases = ( 000000000000000000000302 /* Sources */, 000000000000000000000303 /* Frameworks */, 000000000000000000000304 /* Resources */, ); buildRules = (); dependencies = (); name = "ON COURSE iPad"; productName = "ON COURSE iPad"; productReference = 000000000000000000000308 /* ON COURSE iPad.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+  000000000000000000000300 /* Project object */ = {isa = PBXProject; attributes = { LastUpgradeCheck = 1500; TargetAttributes = { 000000000000000000000301 = { CreatedOnToolsVersion = 15.0; }; }; }; buildConfigurationList = 000000000000000000000314 /* Build configuration list for PBXProject "OnCourseiPad" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ( en, Base, ); mainGroup = 000000000000000000000305; productRefGroup = 000000000000000000000307 /* Products */; projectDirPath = ""; projectRoot = ""; targets = ( 000000000000000000000301 /* ON COURSE iPad */, ); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+  000000000000000000000304 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+  000000000000000000000302 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+    000000000000000000000200 /* OnCourseApp.swift in Sources */,
+    000000000000000000000201 /* ContentView.swift in Sources */,
+    000000000000000000000202 /* SensorManager.swift in Sources */,
+    000000000000000000000203 /* SensorModels.swift in Sources */,
+    000000000000000000000204 /* EFISView.swift in Sources */,
+    000000000000000000000205 /* UIFormat.swift in Sources */,
+    ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+  000000000000000000000310 /* Project Debug */ = {
+    isa = XCBuildConfiguration;
+    buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+      DEBUG_INFORMATION_FORMAT = dwarf;
+      ENABLE_TESTABILITY = YES;
+      ONLY_ACTIVE_ARCH = YES;
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+      SWIFT_OPTIMIZATION_LEVEL = -Onone;
+    };
+    name = Debug;
+  };
+  000000000000000000000311 /* Project Release */ = {
+    isa = XCBuildConfiguration;
+    buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+      DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+      ENABLE_TESTABILITY = NO;
+      ONLY_ACTIVE_ARCH = NO;
+      SWIFT_OPTIMIZATION_LEVEL = -O;
+    };
+    name = Release;
+  };
+  000000000000000000000312 /* Target Debug */ = {
+    isa = XCBuildConfiguration;
+    buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OnCourseiPad/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mohammedsharqi.oncourse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+      SWIFT_OPTIMIZATION_LEVEL = -Onone;
+    };
+    name = Debug;
+  };
+  000000000000000000000313 /* Target Release */ = {
+    isa = XCBuildConfiguration;
+    buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OnCourseiPad/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mohammedsharqi.oncourse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+      SWIFT_OPTIMIZATION_LEVEL = -O;
+    };
+    name = Release;
+  };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+  000000000000000000000314 /* Build configuration list for PBXProject "OnCourseiPad" */ = {
+    isa = XCConfigurationList;
+    buildConfigurations = (
+      000000000000000000000310 /* Debug */,
+      000000000000000000000311 /* Release */,
+    );
+    defaultConfigurationIsVisible = 0;
+    defaultConfigurationName = Release;
+  };
+  000000000000000000000315 /* Build configuration list for PBXNativeTarget "ON COURSE iPad" */ = {
+    isa = XCConfigurationList;
+    buildConfigurations = (
+      000000000000000000000312 /* Debug */,
+      000000000000000000000313 /* Release */,
+    );
+    defaultConfigurationIsVisible = 0;
+    defaultConfigurationName = Release;
+  };
+/* End XCConfigurationList section */
+  };
+  rootObject = 000000000000000000000300 /* Project object */;
+}
