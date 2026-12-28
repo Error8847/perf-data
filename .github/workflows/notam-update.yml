@@ -1,0 +1,90 @@
+    name: Update SANS PIB index
+
+# Local template only. Activate on the repository's default branch after review.
+on:
+  schedule:
+    # Every six hours, at minute 17 UTC. GitHub may delay scheduled runs.
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sans-pib-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the GitHub Pages publishing configuration
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch || github.ref_name }}
+        run: |
+          response="$(gh api "repos/${GITHUB_REPOSITORY}/pages")"
+          branch="$(jq -r '.source.branch' <<<"$response")"
+          folder="$(jq -r '.source.path // "/"' <<<"$response")"
+          build_type="$(jq -r '.build_type // "legacy"' <<<"$response")"
+          if [ "$build_type" != "legacy" ]; then
+            echo "This template requires Deploy from a branch, not GitHub Actions deployment."
+            exit 1
+          fi
+          if [ "$branch" != "$DEFAULT_BRANCH" ]; then
+            echo "Pages branch $branch is not the default branch $DEFAULT_BRANCH."
+            exit 1
+          fi
+          case "$folder" in
+            "/") source_dir="." ;;
+            "/docs") source_dir="docs" ;;
+            *)
+              echo "Unsupported Pages source folder: $folder"
+              exit 1
+              ;;
+          esac
+          {
+            echo "branch=$branch"
+            echo "source_dir=$source_dir"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Check out the default publishing branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.pages.outputs.branch }}
+          fetch-depth: 0
+
+      - name: Fetch and validate the SANS PIB index
+        env:
+          SOURCE_DIR: ${{ steps.pages.outputs.source_dir }}
+        run: |
+          python3 .github/scripts/fetch_pib_index.py "${SOURCE_DIR}/sans/ccms/AIM/PIB/get"
+          # Keep GitHub Pages from treating the static output as Jekyll input.
+          touch "${SOURCE_DIR}/.nojekyll"
+
+      - name: Commit the static PIB index
+        env:
+          PAGES_BRANCH: ${{ steps.pages.outputs.branch }}
+          SOURCE_DIR: ${{ steps.pages.outputs.source_dir }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "${SOURCE_DIR}/sans/ccms/AIM/PIB/get" "${SOURCE_DIR}/.nojekyll"
+          if git diff --cached --quiet; then
+            echo "PIB index unchanged"
+            exit 0
+          fi
+          git commit -m "chore: update SANS PIB index"
+          git push origin "HEAD:${PAGES_BRANCH}"
+
+      - name: Request a GitHub Pages build
+        # Always request a build, including when the previous run pushed but
+        # its build request failed. This makes the next scheduled run retry it.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+
+    
