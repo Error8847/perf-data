@@ -1,0 +1,50 @@
+{
+  "data": [
+    {
+      "id": 61918,
+      "content": "7df25667-15f0-4a93-89b5-d99d2da235be.pdf",
+      "createdBy": "aalrebdi",
+      "createdOn": "2026-12-28T16:00:03.5915546",
+      "lastModifiedBy": null,
+      "lastModifiedOn": "2026-12-28T16:00:03.5484592",
+      "status": true,
+      "labels": [
+        {
+          "id": 65787,
+          "name": "PIB 2026-12-28 Update",
+          "description": "PIB 2026-12-28 Update",
+          "lang_Code": "ar"
+        },
+        {
+          "id": 65788,
+          "name": "PIB 2026-12-28 Update",
+          "description": "PIB 2026-12-28 Update",
+          "lang_Code": "en"
+        }
+      ]
+    },
+    {
+      "id": 61917,
+      "content": "2abbe614-3381-4075-a6ae-c9c0095691f7.pdf",
+      "createdBy": "kkenidri ",
+      "createdOn": "2026-12-28T03:05:10.2482691",
+      "lastModifiedBy": null,
+      "lastModifiedOn": "2026-12-28T03:05:10.2476212",
+      "status": true,
+      "labels": [
+        {
+          "id": 65785,
+          "name": "INTL PIB 2026-12-28",
+          "description": "INTL PIB 2026-12-28",
+          "lang_Code": "ar"
+        },
+        {
+          "id": 65786,
+          "name": "INTL PIB 2026-12-28",
+          "description": "INTL PIB 2026-12-28",
+          "lang_Code": "en"
+        }
+      ]
+    }
+  ]
+}
