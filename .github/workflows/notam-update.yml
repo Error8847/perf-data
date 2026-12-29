@@ -1,4 +1,4 @@
-    name: Update SANS PIB index
+name: Update SANS PIB index
 run-name: Update SANS PIB index
 
 on:
@@ -89,5 +89,3 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
-
-    
