@@ -2167,8 +2167,26 @@ const WX=(()=>{
  function keep(name,txt,at){ const it=pib(txt); if(!it.length) throw new Error('NO NOTAM FOUND IN THIS FILE'); const m=/(\d\d) ([A-Z]{3}) (\d{4}) (\d\d):(\d\d) UTC/.exec(txt), intl=/INTL PIB/.test(txt); N.src=N.src||{}; N.src[intl?'intl':'sa']={t:m?Date.UTC(+m[3],MON.indexOf(m[2]),+m[1],+m[4],+m[5]):at,at,it}; wr(KN,N); return [it.length,intl]; }
  // the bulletin list has no permission for other web sites, so it is read through the /sans path of the site that hosts this page (_redirects / vercel.json)
  async function pull(quiet){ if(nbusy) return; if(!/^https?:$/.test(location.protocol)){ if(!quiet){ nerr='AUTOMATIC NOTAM UPDATE WORKS ONLY FROM A WEB SITE. LOAD THE PIB PDF INSTEAD.'; draw(); } return; } nbusy=true; nerr=''; draw();
-  try{ const j=JSON.parse(await (await get(new URL('sans/ccms/AIM/PIB/get',location.href).href)).text()), l=(j.data||[]).slice().sort((a,b)=>String(b.createdOn).localeCompare(String(a.createdOn))), nm=x=>(x.labels||[]).map(q=>q.name||'').join(' '), pick=f=>l.find(x=>/\.pdf$/i.test(x.content||'')&&f(nm(x))); const F=[pick(n=>/^PIB/.test(n)),pick(n=>/INTL/.test(n))].filter(Boolean); if(!F.length) throw 0; let ok=0; for(const f of F) try{ const c=f.content.split('/').pop(); if(!/^[\w-]+\.pdf$/i.test(c)) continue; keep('',await pdfText(await (await get('https://aimss.sans.com.sa/assets/PIBFiles/'+c,30000)).arrayBuffer()),Date.now()); ok++; }catch(e){} if(!ok) throw 0; }
-  catch(e){ nerr=navigator.onLine===false?'NO INTERNET CONNECTION':'AUTOMATIC NOTAM UPDATE NOT AVAILABLE HERE. LOAD THE PIB PDF INSTEAD.'; } nbusy=false; draw(); }
+  // Prefer the parsed static JSON produced by GitHub Actions. This avoids
+  // relying on the browser's PDF parser or on cross-origin PDF access.
+  try{
+   const data=await (await get(new URL('sans/ccms/AIM/PIB/notam.json',location.href).href)).json(), next=Object.assign({},N.src||{}); let ok=0;
+   for(const k of ['sa','intl']){ const s=data&&data[k]; if(!s||!Array.isArray(s.it)||(s.valid!==true&&!s.it.length)) continue; next[k]={t:Number(s.t)||Date.now(),at:Date.now(),it:s.it}; ok++; }
+   if(!ok) throw new Error('NO VALID PARSED PIB DATA');
+   N.src=next; wr(KN,N);
+  }catch(parsedError){
+   // Compatibility fallback for a repository that has not generated notam.json yet.
+   try{
+    const j=JSON.parse(await (await get(new URL('sans/ccms/AIM/PIB/get',location.href).href)).text()), l=(j.data||[]).slice().sort((a,b)=>String(b.createdOn).localeCompare(String(a.createdOn))), nm=x=>(x.labels||[]).map(q=>q.name||'').join(' '), pick=f=>l.find(x=>/\.pdf$/i.test(x.content||'')&&f(nm(x))); const F=[pick(n=>/^PIB/.test(n)),pick(n=>/INTL/.test(n))].filter(Boolean); if(!F.length) throw new Error('NO PIB PDF ENTRIES'); let ok=0;
+    for(const f of F) try{ const c=f.content.split('/').pop(); if(!/^[\w-]+\.pdf$/i.test(c)) continue; keep('',await pdfText(await (await get('https://aimss.sans.com.sa/assets/PIBFiles/'+c,30000)).arrayBuffer()),Date.now()); ok++; }catch(e){}
+    if(!ok) throw new Error('PDF PARSING FAILED');
+   }catch(e){
+    const detail=(e&&e.message)||(parsedError&&parsedError.message)||'';
+    nerr=navigator.onLine===false?'NO INTERNET CONNECTION':'AUTOMATIC NOTAM UPDATE NOT AVAILABLE HERE. LOAD THE PIB PDF INSTEAD.'+(detail?' ('+detail+')':'');
+    console.error('NOTAM update failed',parsedError,e);
+   }
+  }
+  nbusy=false; draw(); }
  async function files(l){ nerr=''; const o=[]; for(const f of l) try{ const [n,i]=keep(f.name,await pdfText(await f.arrayBuffer()),Date.now()); o.push(`${n} NOTAM ${i?'INTERNATIONAL':'SAUDI ARABIA'}`); }catch(e){ nerr=`${f.name}: ${e.message}`; } if(o.length&&!nerr) nerr='LOADED: '+o.join(', '); draw(); }
 
  /* drawing */
