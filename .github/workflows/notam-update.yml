@@ -1,4 +1,4 @@
-name: Update SANS PIB index
+    name: Update SANS PIB index
 run-name: Update SANS PIB index
 
 on:
@@ -56,24 +56,29 @@ jobs:
           ref: ${{ steps.pages.outputs.branch }}
           fetch-depth: 0
 
-      - name: Fetch and validate the SANS PIB index
+      - name: Install the PDF text extractor
+        run: |
+          python3 -m venv /tmp/notam-venv
+          /tmp/notam-venv/bin/pip install --disable-pip-version-check pymupdf
+
+      - name: Fetch, parse, and validate the SANS PIB bulletins
         env:
           SOURCE_DIR: ${{ steps.pages.outputs.source_dir }}
         run: |
-          python3 .github/scripts/fetch_pib_index.py "${SOURCE_DIR}/sans/ccms/AIM/PIB/get"
+          /tmp/notam-venv/bin/python .github/scripts/fetch_pib_index.py "${SOURCE_DIR}/sans/ccms/AIM/PIB/get" "${SOURCE_DIR}/sans/ccms/AIM/PIB/notam.json"
           # Keep GitHub Pages from treating the static output as Jekyll input.
           touch "${SOURCE_DIR}/.nojekyll"
 
-      - name: Commit the static PIB index
+      - name: Commit the static PIB data
         env:
           PAGES_BRANCH: ${{ steps.pages.outputs.branch }}
           SOURCE_DIR: ${{ steps.pages.outputs.source_dir }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "${SOURCE_DIR}/sans/ccms/AIM/PIB/get" "${SOURCE_DIR}/.nojekyll"
+          git add -- "${SOURCE_DIR}/sans/ccms/AIM/PIB/get" "${SOURCE_DIR}/sans/ccms/AIM/PIB/notam.json" "${SOURCE_DIR}/.nojekyll"
           if git diff --cached --quiet; then
-            echo "PIB index unchanged"
+            echo "PIB data unchanged"
             exit 0
           fi
           git commit -m "chore: update SANS PIB index"
@@ -84,3 +89,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+
+    
