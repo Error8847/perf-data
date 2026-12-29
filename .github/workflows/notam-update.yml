@@ -1,6 +1,6 @@
-    name: Update SANS PIB index
+name: Update SANS PIB index
+run-name: Update SANS PIB index
 
-# Local template only. Activate on the repository's default branch after review.
 on:
   schedule:
     # Every six hours, at minute 17 UTC. GitHub may delay scheduled runs.
@@ -80,11 +80,7 @@ jobs:
           git push origin "HEAD:${PAGES_BRANCH}"
 
       - name: Request a GitHub Pages build
-        # Always request a build, including when the previous run pushed but
-        # its build request failed. This makes the next scheduled run retry it.
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
-
-    
