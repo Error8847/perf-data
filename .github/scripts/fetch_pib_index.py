@@ -1,4 +1,4 @@
-    #!/usr/bin/env python3
+#!/usr/bin/env python3
 """Build static SANS PIB metadata and parsed NOTAM JSON for the app.
 
 The workflow downloads both selected PDFs, extracts their text with PyMuPDF,
@@ -290,5 +290,3 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"NOTAM update failed: {error}", file=sys.stderr)
         sys.exit(1)
-
-    
