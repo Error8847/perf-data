@@ -1,6 +1,6 @@
 {
   "sa": {
-    "t": 1798764720000,
+    "t": 1798848000000,
     "it": [
       {
         "n": "A4412/2026",
@@ -44,22 +44,6 @@
         "b": 1797517020000,
         "e": 1802908740000,
         "x": "REF AIP SUP 31/26 DATED 18 AUG 2026 PHASE 1 CMPL AND\nPHASE 2 ACT."
-      },
-      {
-        "n": "A4131/2026",
-        "s": "OE",
-        "a": "OEBA",
-        "b": 1796034600000,
-        "e": 1798779600000,
-        "x": "REF AIP AD 2.3 AD OPR HR H24."
-      },
-      {
-        "n": "A4130/2026",
-        "s": "OE",
-        "a": "OEBH",
-        "b": 1796028120000,
-        "e": 1798776000000,
-        "x": "REF AIP AD 2.18 ATS COM FAC AFIS OPR HR H24."
       },
       {
         "n": "A4188/2026",
@@ -183,22 +167,6 @@
         "b": 1798772400000,
         "e": 1805976000000,
         "x": "REF AIP AD 2.6 RFFS DOWNGRADED TO CAT 9."
-      },
-      {
-        "n": "A4428/2026",
-        "s": "OE",
-        "a": "OEJN",
-        "b": 1798779600000,
-        "e": 1798803000000,
-        "x": "PORTION TWY M BTN TWY R AND TWY M9 CLSD."
-      },
-      {
-        "n": "A4427/2026",
-        "s": "OE",
-        "a": "OEJN",
-        "b": 1798779600000,
-        "e": 1798804800000,
-        "x": "RWY 16L/34R CLSD\nXNG RWY 16L-34R VIA TWY R, TWY N8, TWY M1 AND TWY N1."
       },
       {
         "n": "A4426/2026",
@@ -1356,8 +1324,66 @@
     "valid": true
   },
   "intl": {
-    "t": 1798764780000,
+    "t": 1798848060000,
     "it": [
+      {
+        "n": "W0006/2027",
+        "s": "HE",
+        "f": "HECC",
+        "lo": "GND",
+        "up": "400FT AGL",
+        "sc": "04 06 11 13 18 20 25 27 0700-1600",
+        "b": 1799046000000,
+        "e": 1801065600000,
+        "a": "HEOC",
+        "al": [
+          "HEOC"
+        ],
+        "x": "MIL EXER WILL TAKE PLACE RADIUS 500M CENTRE 294851N0304932E,HEOC AD\nAFFECTED."
+      },
+      {
+        "n": "W0005/2027",
+        "s": "HE",
+        "f": "HECC",
+        "lo": "GND",
+        "up": "UNL",
+        "sc": "04 11 18 0420-1200 06 13 20 0420-1000",
+        "b": 1799036400000,
+        "e": 1800439200000,
+        "x": "DANGER AREA HED23 IS ACT,UPPER LIMIT RAISED TO UNL."
+      },
+      {
+        "n": "W0004/2027",
+        "s": "HE",
+        "f": "HECC",
+        "lo": "GND",
+        "up": "FL050",
+        "sc": "05 12 14 19 21 26 0420-1000",
+        "b": 1799122800000,
+        "e": 1800957600000,
+        "x": "DANGER AREA HED24 IS ACT."
+      },
+      {
+        "n": "W0003/2027",
+        "s": "HE",
+        "f": "HECC",
+        "lo": "GND",
+        "up": "FL110",
+        "sc": "03-05 10-12 16-19 0600-1200 1600-2200 13 0600-1200",
+        "b": 1798956000000,
+        "e": 1800396000000,
+        "x": "DANGER AREA HED30 IS ACT."
+      },
+      {
+        "n": "W0002/2027",
+        "s": "HE",
+        "f": "HECC",
+        "lo": "GND",
+        "up": "700FT AGL",
+        "b": 1798876800000,
+        "e": 1798894800000,
+        "x": "MIL EXER WILL TAKE PLACE RADIUS 10KM CENTRE 295738N0313647E, TFC TO\nFLW ATC INSTRUCTIONS."
+      },
       {
         "n": "W2539/2026",
         "s": "HE",
@@ -1436,17 +1462,6 @@
         "x": "MIL EXER WI AREA\n321849N0300741E-312943N0305946E-303944N0311027E-303931N0305531E-3122\n22N0301422E-312451N0300141E-315823N0294009E-321849N0300741E, CAIRO\nTMA AFFECTED."
       },
       {
-        "n": "W2512/2026",
-        "s": "HE",
-        "f": "HECC",
-        "lo": "GND",
-        "up": "FL265",
-        "b": 1798492200000,
-        "e": 1799272800000,
-        "est": 1,
-        "x": "MIL EXER WILL TAKE PLACE RADIUS 10 KM CENTRE 305319N0285325E, TFC\nTO FLW ATC INSTRUCTIONS."
-      },
-      {
         "n": "A0591/2026",
         "s": "HE",
         "f": "HECC",
@@ -1500,24 +1515,6 @@
         "b": 1798070400000,
         "e": 1799279940000,
         "x": "TRIGGER NOTAM-PERM AIRAC AMDT 05/26 WEF 24 DEC 2026.\n-WITHDRAWAL OF NOZ VOR/DME AT LIST OF RDO NAV AIDS.\n-AMDT TO ATS RTE L617 L551 AND V604 DUE TO WITHDRAWAL OF NOZ VOR/DME\nAND ADDITION OF SIG POINT AHABE INSTEAD\n-AMDT TO ALEXANDRIA FUEL DUMPING AREA DUE TO WITHDRAWAL OF NOZ\nVOR/DME\n-WITHDRAWAL OF ALI AND MKT NDB AT LIST OF RDO NAV AIDS\n-AMDT TO UPPER/LOWER LIMITS OF FIR SECTORS 1 AND 3 AT ATS AIRSPACE\nSUBSECTION."
-      },
-      {
-        "n": "A0486/2026",
-        "s": "HE",
-        "f": "HECC",
-        "b": 1792728000000,
-        "e": 1817078340000,
-        "est": 1,
-        "x": "ATS RTE L81 PORTION BTN NAGAR/METRU AND ATS RTE T223 SALUN/SIKNO\nLOWER LIMIT CHANGED TO BE FL390."
-      },
-      {
-        "n": "A0430/2026",
-        "s": "HE",
-        "f": "HECC",
-        "b": 1790173800000,
-        "e": 1822348740000,
-        "est": 1,
-        "x": "OUBD TFC FM HEGN AP EXIT LCCC FIR DESTINED AT THE FLW FIR\nEPWW,LBSR,LCCC,LKAA,LRBB,LTAA,LTBB,LWSS,LYBA,LZBB,UDDD,UGGG,UUWV AND\nULLL ONLY SHALL RTE VIA V603 GIDID T91 EMOVA L677 GESON Q777 RASDA OR\nQ777 IMPIP N307 LAKTO.\nADD TO AIP SUP 32/26."
       },
       {
         "n": "W0347/2026",
@@ -1677,6 +1674,15 @@
         "x": "TO FACILITATE THE RESUMPTION OF OVERFLIGHT TFC THROUGH OKAC, TFC\nDEPARTING OTDF INTENDING TO OVERFLY OKAC SHALL FILE VIA ATS RTE L934\nTO DAVUS ONLY.\nALL OTHER TFC SHALL COMPLY WITH THE PUBLISHED SRD.\nALL TFC INTENDING TO OVERFLY OKAC SHALL BE SUBJECT TO ATFM MEASURES\nAS REQUIRED."
       },
       {
+        "n": "A0002/2027",
+        "s": "OJ",
+        "f": "OJAC",
+        "b": 1798845960000,
+        "e": 1798858800000,
+        "est": 1,
+        "x": "ATS RTE L768 SEGMENT NOT AVBL:\nOTILA-SOKAN"
+      },
+      {
         "n": "A0617/2026",
         "s": "OJ",
         "f": "OJAC",
@@ -1820,6 +1826,48 @@
         "x": "NDB BOD 351 KHZ UNSERVICABLE.\nALL SIDS AND STARS DEPENDING ON BOD NDB ARE SUSPENDED."
       },
       {
+        "n": "A0003/2027",
+        "s": "OM",
+        "f": "OMAE",
+        "lo": "SFC",
+        "up": "049FT AGL",
+        "b": 1799060400000,
+        "e": 1799071200000,
+        "a": "OMDW",
+        "al": [
+          "OMDW"
+        ],
+        "x": "UAS ACT WILL TAKE PLACE IN AREA BOUNDED BY LINES JOINING:\n245324.27N 0551059.55E\n245457.11N 0550807.07E\n245509.89N 0550815.56E\n245334.41N 0551105.48E\n245324.27N 0551059.55E"
+      },
+      {
+        "n": "A0002/2027",
+        "s": "OM",
+        "f": "OMAE",
+        "lo": "SFC",
+        "up": "100FT AGL",
+        "b": 1799049600000,
+        "e": 1799071200000,
+        "a": "OMDW",
+        "al": [
+          "OMDW"
+        ],
+        "x": "UAS ACT WILL TAKE PLACE IN AREA BOUNDED BY LINES JOINING:\n245555.94N 0550711.04E\n245734.70N 0550814.85E\n245400.60N 0551438.30E\n245232.10N 0551336.10E\n245555.94N 0550711.04E"
+      },
+      {
+        "n": "A0001/2027",
+        "s": "OM",
+        "f": "OMAE",
+        "lo": "SFC",
+        "up": "400FT AGL",
+        "b": 1798862400000,
+        "e": 1798876800000,
+        "a": "OMDB",
+        "al": [
+          "OMDB"
+        ],
+        "x": "UAS ACT WILL TAKE PLACE IN AREA BOUNDED BY LINES JOINING:\n251752.54N 0552251.55E\n251800.98N 0552253.93E\n251810.57N 0552309.62E\n251758.34N 0552341.79E\n251730.99N 0552322.15E\n251752.54N 0552251.55E"
+      },
+      {
         "n": "A4586/2026",
         "s": "OM",
         "f": "OMAE",
@@ -1895,17 +1943,6 @@
         "x": "UAS ACT WILL TAKE PLACE WI AREA BOUNDED BY LINES JOINING:\n242232.07N 0544029.25E\n242204.21N 0544110.04E\n242102.28N 0544040.99E\n242133.53N 0543957.43E\n242232.07N 0544029.25E"
       },
       {
-        "n": "A4539/2026",
-        "s": "OM",
-        "f": "OMAE",
-        "lo": "SFC",
-        "up": "1500FT AGL",
-        "sc": "1600-0200",
-        "b": 1798473600000,
-        "e": 1798768800000,
-        "x": "UAS ACT WILL TAKE PLACE IN AREA BOUNDED BY LINES JOINING:\n251136.08N 0551557.74E\n251210.86N 0551621.35E\n251139.13N 0551726.04E\n251050.12N 0551643.59E\n251136.08N 0551557.74E"
-      },
-      {
         "n": "A4538/2026",
         "s": "OM",
         "f": "OMAE",
@@ -1951,17 +1988,6 @@
         "x": "UAS ACT WILL TAKE PLACE WI AREA BOUNDED BY LINES JOINING:\n241140.92N 0553917.67E\n241136.45N 0554021.41E\n241017.07N 0554010.38E\n241023.45N 0553905.95E\n241140.92N 0553917.67E"
       },
       {
-        "n": "A4487/2026",
-        "s": "OM",
-        "f": "OMAE",
-        "lo": "SFC",
-        "up": "1312FT AGL",
-        "sc": "1700-0200",
-        "b": 1798390800000,
-        "e": 1798768800000,
-        "x": "UAS ACT WILL TAKE PLACE WI AREA BOUNDED BY LINES JOINING:\n254033.68N 0554459.56E\n254112.51N 0554537.41E\n254052.01N 0554604.20E\n254011.93N 0554523.40E\n254033.68N 0554459.56E"
-      },
-      {
         "n": "A4473/2026",
         "s": "OM",
         "f": "OMAE",
@@ -1980,32 +2006,6 @@
         "b": 1799733600000,
         "e": 1799841600000,
         "x": "DNG AREA OMD 22 ACT"
-      },
-      {
-        "n": "A4439/2026",
-        "s": "OM",
-        "f": "OMAE",
-        "lo": "SFC",
-        "up": "1250FT AGL",
-        "sc": "1300-0200",
-        "b": 1798376400000,
-        "e": 1798768800000,
-        "x": "UAS ACT WILL TAKE PLACE WI AREA BOUNDED BY LINES JOINING:\n241254.83N 0544045.23E\n241257.89N 0544044.69E\n241305.32N 0544032.58E\n241319.39N 0544043.03E\n241335.73N 0544054.41E\n241342.55N 0544055.99E\n241343.94N 0544115.25E\n241336.72N 0544113.77E\n241335.86N 0544119.04E\n241251.08N 0544109.98E\n241254.83N 0544045.23E"
-      },
-      {
-        "n": "A4416/2026",
-        "s": "OM",
-        "f": "OMAE",
-        "lo": "SFC",
-        "up": "600FT AGL",
-        "sc": "1700-0200",
-        "b": 1798477200000,
-        "e": 1798768800000,
-        "a": "OMDB",
-        "al": [
-          "OMDB"
-        ],
-        "x": "UAS ACT WILL TAKE PLACE IN AREA BOUNDED BY LINES JOINING:\n251409.55N 0551757.75E\n251407.00N 0551804.49E\n251403.44N 0551803.23E\n251359.90N 0551801.34E\n251402.57N 0551754.47E\n251405.90N 0551755.46E\n251409.55N 0551757.75E"
       },
       {
         "n": "A4407/2026",
@@ -2920,6 +2920,14 @@
         "x": "DRONE ACTIVITY WILL TAKE PLACE AT THE FLW COORDS :\n175515N 0553207E\n175224N 0553343E\n175050N 0552912E\n175351N 0552731E\n175515N 0553207E (ASHWAIMIYAH - SHALEEM)"
       },
       {
+        "n": "A0002/2027",
+        "s": "OR",
+        "f": "ORBB",
+        "b": 1798844220000,
+        "e": 1798930620000,
+        "x": "BAGHDAD FIR CLSD DUE TO SECURITY REASON.\nUNITED STATES NOTAM OFFICE DISCLAIMS FOREIGN NOTAM ACCURACY\nOR COMPLETENESS"
+      },
+      {
         "n": "A0593/2026",
         "s": "OR",
         "f": "ORBB",
@@ -3202,6 +3210,22 @@
         "x": "NEW FREQ WILL BE USED IN LATAKIA AD:\n119.2 MAIN\n119.6 STANDBY\n118.1 STANDBY\n121.5 EMERGENCY\nREF SYRIAN AIP AD 2.8\nTHE INFORMATION LISTED ABOVE WILL BE DISTRIBUTED BY AIP AMDT."
       },
       {
+        "n": "A0004/2027",
+        "s": "OT",
+        "f": "OTDF",
+        "b": 1798845000000,
+        "e": 1798945200000,
+        "x": "FREE ROUTE AIRSPACE ENTRY AND EXIT POINTS ARE NOT AVAILABLE DUE\nOPS REASON."
+      },
+      {
+        "n": "A0003/2027",
+        "s": "OT",
+        "f": "OTDF",
+        "b": 1798844880000,
+        "e": 1798945200000,
+        "x": "ATS ROUTE M430 SEGMENT DOH-ULIKA AND ATS ROUTE L681 CLSD DUE TO OPS\nREASON."
+      },
+      {
         "n": "A1455/2026",
         "s": "OT",
         "f": "OTDF",
@@ -3224,21 +3248,6 @@
         "e": 1801439940000,
         "est": 1,
         "x": "TO FACILITATE THE RESUMPTION OF OVERFLIGHT TFC THROUGH OKAC FIR,\nTFC DEPARTING OTDF FIR AND OVERFLYING OKAC FIR SHALL FILE\nVIA ATS RTE LUBET L934 IMLAD ONLY.\nALL OTHER TFC SHALL COMPLY WITH THE PUBLISHED SRD.\nTFC OVERFLYING OKAC FIR SHALL BE SUBJECT TO ATFM MEASURES AS\nREQUIRED."
-      },
-      {
-        "n": "A1448/2026",
-        "s": "OT",
-        "f": "OTDF",
-        "lo": "SFC",
-        "up": "1148FT AGL",
-        "sc": "DEC 29-30 2000-0100, DEC 31 1800-2200, JAN 01 1800-2200",
-        "b": 1798574400000,
-        "e": 1798840800000,
-        "a": "OTBD",
-        "al": [
-          "OTBD"
-        ],
-        "x": "REMOTELY PILOTED ACFT SYSTEM (RPAS) ACT WILL TAKE PLACE WI:\nCIRCLE OF 800M RADIUS CENTERED ON 252458.25N 0513003.20E (LUSAIL\nBOULEVARD).\nNOTE:DRONE SHOW 2000 DRONES"
       },
       {
         "n": "A1441/2026",
